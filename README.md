@@ -81,7 +81,3 @@ Web Arayüzünde Sonuç Gösterimi
 > Fikri mülkiyet koruması ve akademik değerlendirme süreçleri nedeniyle özgün **kaynak kodları (.py)**, **eğitilmiş ağırlık dosyaları (.pt)** ve **özel veri seti** kamuya kapalı tutulmaktadır.
 
 - **Proje Adı:** GPR Nesne Tespiti ve Veri Analiz Motoru
-- **Geliştiriciler:**
-  - Şevval Üveyik (Öğrenci No: 22040301034)
-  - Eslem Berra Özel (Öğrenci No: 22040301016)
-- **Lisans:** Tüm hakları saklıdır (Academic & Proprietary).
