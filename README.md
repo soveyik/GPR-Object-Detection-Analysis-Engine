@@ -77,7 +77,7 @@ Web Arayüzünde Sonuç Gösterimi
 ## 📑 Proje Künyesi & Akademik Telif (Credits & Disclaimer)
 
 > **⚠️ BİLGİLENDİRME / ACADEMIC DISCLAIMER:**
-> Bu depo, **Bilgisayar Mühendisliği Lisans Bitirme Projesi** kapsamında geliştirilen GPR Veri Analiz Motoru'nun **portfolyo ve tanıtım (showcase)** versiyonudur.
+> Bu depo, **Yazılım Mühendisliği Lisans Bitirme Projesi** kapsamında geliştirilen GPR Veri Analiz Motoru'nun **portfolyo ve tanıtım (showcase)** versiyonudur.
 > Fikri mülkiyet koruması ve akademik değerlendirme süreçleri nedeniyle özgün **kaynak kodları (.py)**, **eğitilmiş ağırlık dosyaları (.pt)** ve **özel veri seti** kamuya kapalı tutulmaktadır.
 
 - **Proje Adı:** GPR Nesne Tespiti ve Veri Analiz Motoru
